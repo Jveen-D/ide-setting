@@ -1,0 +1,89 @@
+// 将键绑定放在此文件中以覆盖默认值auto[]
+[
+    {
+        "key": "ctrl+alt+t",
+        "command": "-headwind.sortTailwindClasses",
+        "when": "editorFocus"
+    },
+    {
+        "key": "ctrl+alt+t",
+        "command": "extension.cursorTip",
+        "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+win+t",
+        "command": "-extension.cursorTip",
+        "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+enter",
+        "command": "-github.copilot.generate",
+        "when": "editorTextFocus && github.copilot.activated"
+    },
+    {
+        "key": "ctrl+0 ctrl+b",
+        "command": "workbench.files.action.collapseExplorerFolders"
+    },
+    {
+        "key": "alt+enter",
+        "command": "github.copilot.generate",
+        "when": "editorTextFocus && github.copilot.activated && !inInteractiveInput && !interactiveEditorFocused"
+    },
+    {
+        "key": "ctrl+enter",
+        "command": "-github.copilot.generate",
+        "when": "editorTextFocus && github.copilot.activated && !inInteractiveInput && !interactiveEditorFocused"
+    },
+    {
+        "key": "ctrl+i ctrl+s",
+        "command": "editor.action.insertSnippet"
+    },
+    {
+        "key": "ctrl+enter",
+        "command": "-github.copilot.generate",
+        "when": "editorTextFocus && github.copilot.activated && !commentEditorFocused && !inInteractiveInput && !interactiveEditorFocused"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "-composer.sendToAgent",
+        "when": "editorHasPromptBar && editorPromptBarFocused"
+    },
+    {
+        "key": "ctrl+n",
+        "command": "-chatgpt.newChat",
+        "when": "chatgpt.supportsNewChatKeyShortcut"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "-glass.insertSelectionIntoGlassComposer",
+        "when": "isGlassAgentWorkspace && glassActiveTabKind == 'file' || isGlassAgentWorkspace && glassActiveTabKind == 'terminal' || glassDiffLineSelectionActive && isGlassAgentWorkspace && glassActiveTabKind == 'diff' || glassDiffLineSelectionActive && isGlassAgentWorkspace && glassActiveTabKind == 'pr'"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "-workbench.action.focusBrowserLocationBar",
+        "when": "cursor.browserTabEnabled && !auxiliaryBarFocus && !browserEditorTransient && !panelFocus && !sideBarFocus && activeEditor == 'workbench.editor.browserEditor'"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "-aichat.newchataction",
+        "when": "!isGlass"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "-glass.focusBrowserLocationBar",
+        "when": "isGlassAgentWorkspace && !browserViewFocused && !editorTextFocus && !glassDesignModeInputFocused && glassActiveTabKind == 'browser'"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "-glass.focusInput",
+        "when": "isGlassAgentWorkspace && glassActiveTabKind != 'browser' && glassActiveTabKind != 'plan'"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "chatgpt.addToThread"
+    },
+    {
+        "key": "ctrl+o",
+        "command": "workbench.view.extension.codexViewContainer"
+    }
+]

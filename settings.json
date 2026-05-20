@@ -1,0 +1,115 @@
+{
+    "css.lint.duplicateProperties": "warning",
+    "less.lint.duplicateProperties": "warning",
+    "scss.lint.duplicateProperties": "warning",
+    "security.workspace.trust.untrustedFiles": "open",
+    "editor.fontSize": 18,
+    "[vue]": {
+        "editor.autoClosingBrackets": "always",
+        "editor.defaultFormatter": "Vue.volar",
+        "editor.autoClosingDelete": "always",
+        "editor.autoIndent": "full",
+        "editor.formatOnType": true
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "biomejs.biome"
+    },
+    "explorer.confirmDelete": false,
+    "explorer.compactFolders": false,
+    "typescript.disableAutomaticTypeAcquisition": true,
+    "editor.wordWrap": "off",
+    "editor.suggest.showSnippets": true,
+    "editor.tabCompletion": "on",
+    "editor.snippetSuggestions": "top",
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": "never",
+        "source.fixAll": "never"
+    },
+    "html.format.indentInnerHtml": true,
+    "files.associations": {
+        ".eslintrc": "json"
+    },
+    "[html]": {
+        "editor.suggest.insertMode": "replace"
+    },
+    "javascript.validate.enable": false,
+    "explorer.confirmDragAndDrop": false,
+    "editor.bracketPairColorization.enabled": true,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.foldingImportsByDefault": true,
+    "editor.showFoldingControls": "always",
+    "notebook.showFoldingControls": "always",
+    "javascript.updateImportsOnFileMove.enabled": "always",
+    "extensions.ignoreRecommendations": true,
+    "editor.formatOnType": true,
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "workbench.startupEditor": "none",
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "git.confirmSync": false,
+    "editor.inlineSuggest.enabled": true,
+    "editor.fontLigatures": false,
+    "editor.fontWeight": "normal",
+    "turboConsoleLog.quote": "'",
+    "editor.acceptSuggestionOnCommitCharacter": false,
+    "editor.suggest.shareSuggestSelections": true,
+    "editor.suggest.showStatusBar": true,
+    "editor.suggest.localityBonus": true,
+    "editor.suggest.filterGraceful": false,
+    "editor.suggestSelection": "recentlyUsedByPrefix",
+    "editor.suggest.preview": true,
+    "editor.acceptSuggestionOnEnter": "on",
+    "editor.suggest.showClasses": false,
+    "editor.suggest.showColors": false,
+    "editor.suggest.showConstructors": false,
+    "editor.suggest.showCustomcolors": false,
+    "editor.suggest.showDeprecated": false,
+    "editor.stickyScroll.enabled": true,
+    "editor.guides.bracketPairs": true,
+    "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+    "workbench.editor.wrapTabs": true,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "git.autofetch": true,
+    "gitlens.views.branches.branches.layout": "list",
+    "http.proxyAuthorization": null,
+    "editor.formatOnSave": true,
+    "git.replaceTagsWhenPull": true,
+    "workbench.sideBar.location": "right",
+    "git.openRepositoryInParentFolders": "always",
+    "json.schemaDownload.trustedDomains": {
+        "https://schemastore.azurewebsites.net/": true,
+        "https://raw.githubusercontent.com/microsoft/vscode/": true,
+        "https://raw.githubusercontent.com/devcontainers/spec/": true,
+        "https://www.schemastore.org/": true,
+        "https://json.schemastore.org/": true,
+        "https://json-schema.org/": true,
+        "https://developer.microsoft.com/json-schemas/": true,
+        "https://biomejs.dev": true
+    },
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+    "cursor.cpp.disabledLanguages": [
+        "scminput"
+    ],
+    "explorer.copyPathSeparator": "/",
+    "explorer.copyRelativePathSeparator": "/",
+    "editor.minimap.enabled": true,
+    "chatgpt.localeOverride": "zh-CN",
+    "chatgpt.composerEnterBehavior": "cmdIfMultiline",
+    "biome.suggestInstallingGlobally": false,
+    "redhat.telemetry.enabled": true,
+    "window.autoDetectColorScheme": false,
+    "workbench.colorCustomizations": {
+        "tab.activeBackground": "#263244",
+        "tab.activeForeground": "#E5E7EB",
+        "tab.activeBorderTop": "#4F7FCF",
+        "tab.inactiveBackground": "#1E1E1E",
+        "tab.inactiveForeground": "#8B949E"
+    }
+}
